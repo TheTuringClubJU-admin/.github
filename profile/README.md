@@ -2,8 +2,8 @@
 
 > Automated contribution statistics across public repositories.
 
-**Last updated:** 2026-11-30 15:31 UTC
-**Reporting month:** 2026-11 UTC
+**Last updated:** 2026-12-01 22:42 UTC
+**Reporting month:** 2026-12 UTC
 
 ## Organization overview — all time
 
@@ -11,11 +11,11 @@
 |---:|---:|---:|---:|---:|---:|---:|---:|
 | 3 | 13 | 503 | 87 | 75 | 90 | +159,933 | -28,188 |
 
-## Current month — 2026-11
+## Current month — 2026-12
 
 | Commits | PRs opened | PRs merged | Reviews | Lines added | Lines deleted |
 |---:|---:|---:|---:|---:|---:|
-| 309 | 41 | 34 | 68 | +111,391 | -23,298 |
+| 0 | 0 | 0 | 0 | +0 | -0 |
 
 ## All-time contributor leaderboard
 
@@ -39,14 +39,14 @@
 
 | Contributor | Commits | PRs opened | PRs merged | Reviews | Lines added | Lines deleted |
 |---|---:|---:|---:|---:|---:|---:|
-| [@CODING-DARSH](https://github.com/CODING-DARSH) | 115 | 13 | 13 | 24 | +32,163 | -4,976 |
-| [@Swapnil-Ghosh06](https://github.com/Swapnil-Ghosh06) | 108 | 8 | 5 | 0 | +55,683 | -9,607 |
-| [@Haripriya24071](https://github.com/Haripriya24071) | 41 | 3 | 3 | 42 | +2,988 | -508 |
-| [@subham-OPS08](https://github.com/subham-OPS08) | 22 | 6 | 4 | 0 | +6,296 | -2,546 |
-| [@krishnapriya-op](https://github.com/krishnapriya-op) | 9 | 5 | 4 | 2 | +3,096 | -869 |
-| [@shxhxn](https://github.com/shxhxn) | 10 | 5 | 4 | 0 | +8,423 | -4,325 |
-| [@sankarpandey482006-cloud](https://github.com/sankarpandey482006-cloud) | 1 | 1 | 1 | 0 | +33 | -2 |
-| [@syedzahidsaleem](https://github.com/syedzahidsaleem) | 3 | 0 | 0 | 0 | +2,709 | -465 |
+| [@CODING-DARSH](https://github.com/CODING-DARSH) | 0 | 0 | 0 | 0 | +0 | -0 |
+| [@Swapnil-Ghosh06](https://github.com/Swapnil-Ghosh06) | 0 | 0 | 0 | 0 | +0 | -0 |
+| [@subham-OPS08](https://github.com/subham-OPS08) | 0 | 0 | 0 | 0 | +0 | -0 |
+| [@Haripriya24071](https://github.com/Haripriya24071) | 0 | 0 | 0 | 0 | +0 | -0 |
+| [@krishnapriya-op](https://github.com/krishnapriya-op) | 0 | 0 | 0 | 0 | +0 | -0 |
+| [@sankarpandey482006-cloud](https://github.com/sankarpandey482006-cloud) | 0 | 0 | 0 | 0 | +0 | -0 |
+| [@syedzahidsaleem](https://github.com/syedzahidsaleem) | 0 | 0 | 0 | 0 | +0 | -0 |
+| [@shxhxn](https://github.com/shxhxn) | 0 | 0 | 0 | 0 | +0 | -0 |
 | [@TheTuringClubJU-admin](https://github.com/TheTuringClubJU-admin) | 0 | 0 | 0 | 0 | +0 | -0 |
 | [@sukrit325](https://github.com/sukrit325) | 0 | 0 | 0 | 0 | +0 | -0 |
 | [@Diganth07](https://github.com/Diganth07) | 0 | 0 | 0 | 0 | +0 | -0 |
