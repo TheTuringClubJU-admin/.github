@@ -2,8 +2,8 @@
 
 > Automated contribution statistics across public repositories.
 
-**Last updated:** 2026-12-31 12:23 UTC
-**Reporting month:** 2026-12 UTC
+**Last updated:** 2027-01-01 12:52 UTC
+**Reporting month:** 2027-01 UTC
 
 ## Organization overview — all time
 
@@ -11,7 +11,7 @@
 |---:|---:|---:|---:|---:|---:|---:|---:|
 | 3 | 13 | 503 | 87 | 75 | 90 | +159,933 | -28,188 |
 
-## Current month — 2026-12
+## Current month — 2027-01
 
 | Commits | PRs opened | PRs merged | Reviews | Lines added | Lines deleted |
 |---:|---:|---:|---:|---:|---:|
